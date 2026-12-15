@@ -3,7 +3,7 @@
 # (the "Watch upstream" workflow). Bump epoch to force a package rebuild.
 package:
   name: keycloak
-  version: 26.8.2
+  version: 26.8.3
   epoch: 0
   description: Open Source Identity and Access Management
   copyright:
@@ -86,7 +86,7 @@ pipeline:
     with:
       repository: https://github.com/keycloak/keycloak
       tag: ${{package.version}}
-      expected-commit: e514445f9dcdabc5bdcf67cab56c1e49655de067
+      expected-commit: 877a59c2b810b774b743818e805d132983803b0c
 
   - name: Apply dependency overrides
     runs: |
