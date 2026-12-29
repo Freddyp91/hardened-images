@@ -9,9 +9,9 @@
     "image": "quay.io/keycloak/keycloak:26.8.4"
   },
   "latest": {
-    "builtAt": "2026-12-29T07:15:17.985Z",
+    "builtAt": "2026-12-29T20:03:30.183Z",
     "version": "26.8.4",
-    "digest": "sha256:712b5947be4a4a773a204d63aa1ab1dca1c30cbc8cd3e5e1eb7ff41c98f0ff78",
+    "digest": "sha256:79b9c5ddccb0ee33fac4af451e3cd1fa4d5c1de21e08927a27d2dca9336297e7",
     "vulns": {
       "critical": 0,
       "high": 0,
@@ -34,11 +34,39 @@
       "os": 62,
       "libraries": 1
     },
-    "runUrl": "https://github.com/Freddyp91/hardened-images/actions/runs/52470470057",
+    "runUrl": "https://github.com/Freddyp91/hardened-images/actions/runs/52601931366",
     "topVulns": [],
     "packageCount": 549
   },
   "history": [
+    {
+      "builtAt": "2026-12-29T20:03:30.183Z",
+      "version": "26.8.4",
+      "digest": "sha256:79b9c5ddccb0ee33fac4af451e3cd1fa4d5c1de21e08927a27d2dca9336297e7",
+      "vulns": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0,
+        "total": 0,
+        "fixable": 0,
+        "os": 0,
+        "libraries": 0
+      },
+      "upstreamVulns": {
+        "critical": 0,
+        "high": 1,
+        "medium": 30,
+        "low": 32,
+        "unknown": 0,
+        "total": 63,
+        "fixable": 1,
+        "os": 62,
+        "libraries": 1
+      },
+      "runUrl": "https://github.com/Freddyp91/hardened-images/actions/runs/52601931366"
+    },
     {
       "builtAt": "2026-12-29T07:15:17.985Z",
       "version": "26.8.4",
